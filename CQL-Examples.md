@@ -22,13 +22,15 @@ context Patient
 
 define InDemographic:
     AgeInYearsAt(start of MeasurementPeriod) >= 2 and AgeInYearsAt(start of MeasurementPeriod) < 18
+```
 
+**SPARQL**
+
+```XML
 
     ?patient	fhir:Patient.birthDate	?bn_birthdate .
     ?bn_birthdate		fhir:value	?birthdate .
     FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2&&  (YEAR(?birthdate) - YEAR("2010-01-01")) <  18)  
-
-
 ```
 
 
