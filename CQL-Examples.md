@@ -38,7 +38,7 @@ define InDemographic:
 
     ?patient	fhir:Patient.birthDate	?bn_birthdate .
     ?bn_birthdate		fhir:value	?birthdate .
-    FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2&&  (YEAR(?birthdate) - YEAR("2010-01-01")) <  18)  
+    FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2 &&  (YEAR(?birthdate) - YEAR("2010-01-01")) <  18)  
 ```
 ### 2. define Pharyngitis
 
@@ -112,7 +112,7 @@ FILTER (str(?system) = 'SNOMEDCT' || str(?system) = 'CPT' )
 
 ?patient	fhir:Patient.birthDate	?bn_birthdate .
 ?bn_birthdate		fhir:value	?birthdate .
-FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2&&  (YEAR(?birthdate) - YEAR("2099-01-01")) <  18)
+FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2 &&  (YEAR(?birthdate) - YEAR("2099-01-01")) <  18)
 
 ?encounter	fhir:Encounter.period	?bn_period .
 ?bn_period		fhir:Period.start	?bn_start .
