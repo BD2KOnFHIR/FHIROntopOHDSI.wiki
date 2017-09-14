@@ -18,7 +18,7 @@ context Patient
 
 ### define InDemographic:
 
-'''XML
+```XML
 
 define InDemographic:
     AgeInYearsAt(start of MeasurementPeriod) >= 2 and AgeInYearsAt(start of MeasurementPeriod) < 18
