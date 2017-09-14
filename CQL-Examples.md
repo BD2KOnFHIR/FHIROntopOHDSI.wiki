@@ -34,7 +34,7 @@ define InDemographic:
 
 **SPARQL**
 
-```XML
+```sparql
 
     ?patient	fhir:Patient.birthDate	?bn_birthdate .
     ?bn_birthdate		fhir:value	?birthdate .
@@ -49,7 +49,7 @@ define Pharyngitis:
 ```
 **SPARQL**
 
-```XML
+```sparql
 { ?condition	fhir:Condition.subject	?patient .
 ?condition	fhir:Condition.code	?coding_code .
 ?coding_code	fhir:Coding.code	?bn_code .
@@ -80,7 +80,7 @@ define Antibiotics:
 ```
 **SPARQL**
 
-```XML
+```sparql
 ?medicationrequest	fhir:MedicationRequest.subject	?patient .
 ?medicationrequest	fhir:MedicationRequest.medicationCodeableConcept	?coding_code .
 ?coding_code	fhir:Coding.code	?bn_code .
@@ -100,8 +100,7 @@ define MeasurementPeriodEncounters:
 
 ```
 **SPARQL**
-
-```XML
+```sparql
 ?encounter	fhir:Encounter.subject	?patient .
 ?encounter	fhir:Encounter.type	?coding_code .
 ?coding_code	fhir:Coding.code	?bn_code .
@@ -228,3 +227,4 @@ define StrepTestEncounters:
 
 * https://github.com/cqframework/clinical_quality_language
 * https://stackoverflow.com/questions/26252591/mac-os-x-and-multiple-java-versions
+* https://github.com/anqit/spanqit/wiki
