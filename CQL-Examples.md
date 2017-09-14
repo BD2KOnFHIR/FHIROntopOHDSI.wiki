@@ -1,4 +1,5 @@
 ## CQL2SPARQL Transformation Example
+### CQL Header
 
 ```xml
 using FHIR
@@ -13,8 +14,20 @@ parameter MeasurementPeriod Interval<DateTime>
 
 context Patient
 
+'''
+
+### define InDemographic:
+
+'''XML
+
 define InDemographic:
     AgeInYearsAt(start of MeasurementPeriod) >= 2 and AgeInYearsAt(start of MeasurementPeriod) < 18
+
+
+    ?patient	fhir:Patient.birthDate	?bn_birthdate .
+    ?bn_birthdate		fhir:value	?birthdate .
+    FILTER ( (YEAR(?birthdate) - YEAR("2010-01-01")) >=  2&&  (YEAR(?birthdate) - YEAR("2010-01-01")) <  18)  
+
 
 ```
 
