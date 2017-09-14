@@ -1,4 +1,4 @@
-## CQL Example Using FHIR
+## An Example of CQL Using FHIR
 
 ```xml
 library CMS146 version '2'
