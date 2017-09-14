@@ -15,6 +15,14 @@ parameter MeasurementPeriod Interval<DateTime>
 context Patient
 
 ```
+### set parameter MeasurementPeriod 
+
+
+```XML
+    private static String measure_start_date = "2010-01-01";
+    private static String measure_end_date = "2099-01-01";
+
+```
 
 ### 1. define InDemographic
 
