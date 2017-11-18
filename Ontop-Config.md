@@ -1,6 +1,6 @@
 
 
-## Configure Note
+## Configuration Note
 
 ```xml
 
