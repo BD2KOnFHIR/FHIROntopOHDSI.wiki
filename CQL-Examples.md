@@ -10,6 +10,8 @@
 * MAT: https://www.emeasuretool.cms.gov/
 * Programming with RDF4J: http://docs.rdf4j.org/programming/
 * Jena SPARQL: https://jena.apache.org/documentation/query/manipulating_sparql_using_arq.html
+* XML Text Editor: https://github.com/kdekooter/xml-text-editor/
+* How to Create an Executable JAR with Maven http://www.baeldung.com/executable-jar-with-maven
 
 
 ## CQL2SPARQL Transformation Example
