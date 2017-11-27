@@ -1,3 +1,17 @@
+## Userful Links
+
+* https://github.com/cqframework/clinical_quality_language
+* https://stackoverflow.com/questions/26252591/mac-os-x-and-multiple-java-versions
+* https://github.com/anqit/spanqit/wiki
+* CQL Education Materials: https://ecqi.healthit.gov/cql/cql-educational-resources
+* CQL Engine: https://github.com/DBCG/cql_engine
+* CQL Development: https://github.com/esacinc
+* CQL-Formatting-and-Usage-Wiki: https://github.com/esacinc/CQL-Formatting-and-Usage-Wiki
+* MAT: https://www.emeasuretool.cms.gov/
+* Programming with RDF4J: http://docs.rdf4j.org/programming/
+* Jena SPARQL: https://jena.apache.org/documentation/query/manipulating_sparql_using_arq.html
+
+
 ## CQL2SPARQL Transformation Example
 ### CQL Header
 
@@ -223,8 +237,3 @@ define StrepTestEncounters:
 ```
 
 
-## Userful Links
-
-* https://github.com/cqframework/clinical_quality_language
-* https://stackoverflow.com/questions/26252591/mac-os-x-and-multiple-java-versions
-* https://github.com/anqit/spanqit/wiki
